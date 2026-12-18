@@ -1,4 +1,4 @@
-# TASK 2 — Chatbot for FAQs
+Chatbot for FAQs
 
 A responsive FAQ chatbot built with Python, Flask and NLP. It preprocesses user questions, represents FAQ questions using TF-IDF, compares them using cosine similarity and returns the best matching answer.
 
